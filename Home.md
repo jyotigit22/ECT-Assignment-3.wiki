@@ -12,4 +12,4 @@ Anchor text is the clickable text on a webpage. It is designed in such a way tha
 
 # Link
 
-Link (shortform of hyperlink) is an HTML coding which directs the reader to a new page when clicked or tapped on. It provides the simple means of navigation between the two correlated webpages for further information. It is basically used in more or less all the webpages. A link can be in any form like an image, button, text or any other HTML element. E.g- [https://www.samyakonline.net/images/banner/seo-packages.jpg](https://www.sixpl.com/pricing/seo-packages) click on the image to get more information on sixpl seo packages.
+Link (short form of the hyperlink) is an HTML coding that directs the reader to a new page when clicked or tapped on. It provides a simple means of navigation between the two correlated webpages for further information. It is basically used in more or less all the webpages. A link can be in any form like an image, button, text, or any other HTML element. E.g- [image](https://www.samyakonline.net/images/banner/seo-packages.jpg) click on the image to get more information on sixpl.com SEO packages.
